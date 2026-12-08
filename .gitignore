@@ -1,0 +1,15 @@
+
+# Môi trường và bí mật
+.venv/
+.env
+*.json
+
+# File tạm
+__pycache__/
+.ipynb_checkpoints/
+
+# Dữ liệu (quá lớn, tải từ Kaggle)
+data/
+*.csv
+*.zip
+!docs/*.csv
